@@ -47,15 +47,15 @@ python -m pytest tests/
 <div align="center">
   <div style="display:inline-block;padding:14px 18px;border-radius:16px;border:1px solid #2df2ff;background:#0f1118;color:#f7f4ff;font-family:Arial,sans-serif;">
     <div style="font-size:12px;letter-spacing:0.18em;text-transform:uppercase;color:#9c98ad;">Pavia Weather</div>
-    <div style="font-size:28px;font-weight:700;margin:6px 0;">🌫️ 2.7&deg;C</div>
-    <div style="font-size:12px;color:#9c98ad;">Updated 2026-12-11T08:00</div>
-    <div style="margin-top:8px;font-size:12px;color:#d6d0ff;">Humidity 99% · Wind 9.9 km/h</div>
+    <div style="font-size:28px;font-weight:700;margin:6px 0;">🌧️ -0.3&deg;C</div>
+    <div style="font-size:12px;color:#9c98ad;">Updated 2026-12-12T08:00</div>
+    <div style="margin-top:8px;font-size:12px;color:#d6d0ff;">Humidity 99% · Wind 7.1 km/h</div>
   </div>
 </div>
 
 | Time (Europe/Rome) | Temp (°C) | Humidity (%) | Wind (km/h) | Wind Dir (°) | Precip (mm) | Code |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-11T08:00 | 2.7 | 99 | 9.9 | 237 | 0.0 | 45 🌫️ |
+| 2026-12-12T08:00 | -0.3 | 99 | 7.1 | 221 | 0.0 | 56 🌧️ |
 <!-- WEATHER:END -->
 
 ## Astro UI
