@@ -1,9 +1,9 @@
 {
-  "time": "2026-12-26T08:00",
-  "temperature_2m": 1.5,
-  "relative_humidity_2m": 98.0,
-  "wind_speed_10m": 5.8,
-  "wind_direction_10m": 266.0,
+  "time": "2026-12-27T08:00",
+  "temperature_2m": 1.6,
+  "relative_humidity_2m": 100.0,
+  "wind_speed_10m": 6.2,
+  "wind_direction_10m": 280.0,
   "precipitation": 0.0,
   "weathercode": 45
 }
